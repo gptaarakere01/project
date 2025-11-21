@@ -1,0 +1,9 @@
+print("hello")
+a=10
+b=10
+ca+b
+print(a)
+aa=45
+bb="rajath"
+cc=aa+bb
+print(cc)
